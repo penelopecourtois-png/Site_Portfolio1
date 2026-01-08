@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="Styles_3.css">
+<header>FESTIVAL STARQUEST<br>
+<div class="ligne"><a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/index.html"> Accueil</a>
+    <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page%202_lattention"> L'Attention</a>
+     <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page4">Lampes</a>
+    <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page5.html">JPO </a>
+<a href="#bas">Contact</a><!--chatgpt ma aidé a codé pour défiler la page vers le bas lorsqu’on clique sur « Contact »-->
+</div></header><!--J'ai demandé à chatgpt pour saoir comment faire l'encadré-->   
+<p>Création et mise en place de décors  dans le cadre d’un stage pour le festival Starquest (Lyon), sur le thème de Star Wars.
+La création de décors joue un rôle essentiel dans l’immersion des visiteurs. L’objectif étant de créer une ambiance qui stimule l’imagination et transporte le public dans un monde alternatif. Chaque élément du décor est pensé pour renforcer le sentiment d’évasion et de découverte.</p><br>
+<IMG src="portfolio_10.png"/><br>
+<IMG src="portfolio_9.png"/><br>
+<hr>
+<div style="height: 10px;"></div>
+<div id="bas">
+<div class="element">Contact <br>
+<a href=https://www.linkedin.com/in/penelope-courtois-le-huu> Mon linkedin</a></div></div>

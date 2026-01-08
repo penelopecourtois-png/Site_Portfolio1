@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="Styles_4.css">
+<header>LAMPES<br>
+<div class="ligne"><a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/index.html"> Accueil</a>
+    <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page%202_lattention"> L'Attention</a>
+     <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page3_stage">Festival Starquest</a>
+    <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page5.html">JPO </a>
+<a href="#bas">Contact</a><!--chatgpt ma aidé a codé pour défiler la page vers le bas lorsqu’on clique sur « Contact »-->
+</div></header> <!--J'ai demandé à chatgpt pour savoir comment faire l'encadré-->   
+<h2>Maquette, Lampe Kandem n°702, Marianne Brandt</h2><br>
+<IMG src="portfolio_23.png"alt="portfolio_23" width="965" height="730"/><br>
+<h2>Abat-Jour</h2>
+<p>Abat-Jour réalisé sur le logiciel solidwerks, avant de la découper dans du carton à la stratoconception.</p>
+<IMG src="portfolio_25.png"alt="portfolio_23" width="830" height="965"/><br>
+<hr>
+<div style="height: 10px;"></div>
+<div id="bas">
+<div class="element">Contact <br>
+<a href=https://www.linkedin.com/in/penelope-courtois-le-huu> Mon linkedin</a></div></div>

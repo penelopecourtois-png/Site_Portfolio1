@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="Styles_2.css">
+<header>L'ATTENTION<br>
+<div class="ligne"><a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/index.html"> Accueil</a>
+    <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page3_stage"> Festival Starquest</a>
+     <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page4">Lampes</a>
+    <a href="file:///C:/Users/User/Documents/DSAA/cr%C3%A9ativ%C3%A9%20artifitiel/radical%20web/page5.html">JPO </a>
+<a href="#bas">Contact</a><!--chatgpt ma aidé a codé pour défiler la page vers le bas lorsqu’on clique sur « Contact »-->
+</div></header><!--J'ai demandé à chatgpt pour saoir comment faire l'encadré-->   
+<p>Ce projet consiste à concevoir une gamme de petits objets qui favorisent la concentration des élèves en classe. Ces objets sont pensés spécifiquement pour des environnements d’apprentissage visuellement riches, où l’excès d’informations peut nuire à l’attention.</p>
+<IMG src="portfolio_16.png"alt="portfolio_15" width="100%" height="auto"/><br>
+<div class="container"><IMG src="portfolio_15.png"alt="portfolio_15" width="70%" height="auto"/>
+<video width="640" controls>
+  <source src="Mise_en_situation.mp4" type="video/mp4" muted autoplay loop><!--Cette ligne de code est pour que la vidéo soit en boucle et sans son mais cela ne fonctionne pas--> <source src="Mise_en_situation.mp4"alt="Mise_en_situation"muted/></video></div>
+<hr>
+<div style="height: 10px;"></div>
+<div id="bas">
+<div class="element">Contact <br>
+<a href=https://www.linkedin.com/in/penelope-courtois-le-huu> Mon linkedin</a></div></div>
